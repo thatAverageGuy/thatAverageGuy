@@ -1,8 +1,8 @@
 # Yogesh Kumar Singh
 
-**Lead AI Engineer · Model Optimization & Deployment · LLM/SLM Systems · Document AI**
+**Lead AI Engineer @ FreechargeBiz · Model Optimization & Deployment · LLM/SLM Systems · Document AI**
 
-I build AI systems that turn unstructured data into reliable, deployable software. My work spans document processing, computer vision, LLM applications, model training, fine-tuning, distillation, hardware-aware optimization and production ML infrastructure, with a current focus on fintech.
+I build AI systems that turn unstructured data into reliable, deployable software. My work spans document processing, computer vision, LLM applications, model training, fine-tuning, distillation, hardware-aware optimization and production ML infrastructure, with a current focus on fintech at FreechargeBiz.
 
 ## Engineering focus
 
