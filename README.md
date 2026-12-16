@@ -5,6 +5,7 @@ ML Systems · Applied AI · Model Engineering</p>
 <p align="center">
   <a href="https://themlyogi.in"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-18181b?style=for-the-badge"/></a>
   <a href="https://venaai.com"><img alt="VenaAI" src="https://img.shields.io/badge/VenaAI-AI_Consulting-2563eb?style=for-the-badge"/></a>
+  <a href="https://yapdojo.com"><img alt="YapDojo" src="https://img.shields.io/badge/YapDojo-8c52ff?style=for-the-badge"/></a>
   <a href="https://github.com/thatAverageGuy?tab=repositories"><img alt="Open source" src="https://img.shields.io/badge/Open_Source-18181b?style=for-the-badge&logo=github"/></a>
 </p>
 
@@ -50,7 +51,7 @@ I engineer AI across the model lifecycle — from data and training to hardware-
 
 Co-founder of an AI consultancy focused on custom generative AI, document intelligence and process automation. Building solutions around real business problems, with production deployment in mind.
 
-### YapDojo — AI-powered interview preparation
+### [YapDojo](https://yapdojo.com) — AI-powered interview preparation
 
 An independent product venture exploring conversational AI for interview practice, with real-time speech interfaces and personalized feedback.
 
@@ -60,4 +61,4 @@ Open to scoped remote engineering engagements, technical consulting and open-sou
 
 I value measurable acceptance criteria, reproducible results and documented handoffs.
 
-<p align="center"><a href="https://themlyogi.in">Portfolio</a> · <a href="https://venaai.com/">VenaAI</a> · <a href="https://github.com/thatAverageGuy">GitHub</a></p>
+<p align="center"><a href="https://themlyogi.in">Portfolio</a> · <a href="https://venaai.com/">VenaAI</a> · <a href="https://yapdojo.com">YapDojo</a> · <a href="https://github.com/thatAverageGuy">GitHub</a></p>
