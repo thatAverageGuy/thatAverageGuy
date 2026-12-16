@@ -25,7 +25,7 @@ I build AI systems that turn unstructured data into reliable, deployable softwar
 
 ## Short engineering engagements
 
-Open to scoped, remote engineering engagements and open-source contributions, subject to availability and conflict-of-interest checks.
+Open to scoped, remote engineering engagements and open-source contributions.
 
 - OCR and document extraction prototypes, debugging and accuracy evaluation.
 - LLM integration, RAG evaluation and reliability improvements.
@@ -34,7 +34,7 @@ Open to scoped, remote engineering engagements and open-source contributions, su
 - LLM/SLM deployment and serving on target infrastructure.
 - ML pipeline reviews, reproducible experiments and API integration.
 
-I prefer clearly defined deliverables, measurable acceptance criteria and documented handoffs. Typical engagement length: a few days to three weeks.
+I prefer clearly defined deliverables, measurable acceptance criteria and documented handoffs.
 
 ## Contact
 
